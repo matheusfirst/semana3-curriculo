@@ -1,0 +1,158 @@
+#link-menu
+{
+    text-align: center;
+}
+
+#link-menu li
+{
+    display: inline;
+}
+
+#link-menu li a
+{
+    text-decoration: none;
+    color: black;
+    padding-inline: 10px;
+}
+
+#link-menu li a:hover
+{
+    color: gray;
+}
+
+#main-header h1
+{
+    font-size: 36px;
+    padding-bottom: 10px;
+    text-align: center;
+}
+
+#delimiter
+{
+    border-bottom: 1px solid black;
+}
+
+main h1
+{
+    text-align: center;
+    font-size: 30px;
+}
+
+#lista-contatos
+{
+    margin-top: -25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#lista-contatos li
+{
+    display: inline;
+    padding-inline: 15px;
+}
+
+#lista-contatos li a
+{
+    text-decoration: underline;
+    color: black;
+}
+
+#lista-contatos li a:hover
+{
+    color: gray;
+}
+
+#lista-contatos img
+{
+    height: 20px;
+    width: 20px;
+}
+
+#lateral
+{
+    margin-top: -100px;
+    height: 100%;
+    width: 400px;
+}
+
+#lateral img
+{
+    display: block;
+    margin: auto;
+    width: 300px;
+    height: 300px;
+    border-radius: 10px;
+}
+
+#conteudo-aside h2
+{
+    font-size: 25px;
+    text-align: center;
+}
+
+#conteudo-aside ul
+{
+    margin-left: 45px;
+    margin-top: -15px;
+    text-align: left;
+    font-size: 20px;
+}
+
+main
+{
+    margin-top: -400px;
+    margin-left: 450px;
+}
+
+section h2
+{
+    font-size: 30px;
+    border-bottom: 1px solid black;
+    width: 95%;
+}
+
+.box-ensino h3
+{
+    display: flex;
+    flex-direction: row;
+    font-size: 20px;
+}
+
+.box-ensino p
+{
+    margin-top: -10px;
+    font-size: 20px;
+}
+
+.box-projetos h3
+{
+    font-size: 25px;
+}
+
+.box-projetos .tempo-projeto
+{
+    color:rgb(80, 80, 80);
+    margin-top: -20px;
+    font-size: 20px;
+}
+
+.box-bullet-points
+{
+    font-size: 20px;
+}
+
+
+
+footer p
+{
+    margin-top: 100px;
+    opacity: 70%;
+    text-align: center;
+}
+
+.skills p
+{
+    margin-bottom: -15px;
+    font-size: 20px;
+}
